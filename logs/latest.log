@@ -1,0 +1,1691 @@
+[00:54:40] [main/INFO]: Loading Minecraft 1.21.1 with Fabric Loader 0.18.4
+[00:54:40] [ForkJoinPool-1-worker-10/WARN]: The mod "accessories_compat_layer" contains invalid entries in its mod json:
+- Unsupported root entry "#COMMENT_breaks" at line 53 column 20
+[00:54:40] [ForkJoinPool-1-worker-4/WARN]: Mod com_github_rtyley_animated-gif-lib-for-java uses the version animated-gif-lib-1.7 which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'animated'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[00:54:40] [ForkJoinPool-1-worker-13/WARN]: Mod legendarymonuments uses the version Cobbleverse which isn't compatible with Loader's extended semantic version format (Could not parse version number component 'Cobbleverse'!), SemVer is recommended for reliably evaluating dependencies and prioritizing newer version
+[00:54:40] [main/INFO]: Loading 270 mods:
+	- accessories 1.1.0-beta.53+1.21.1
+	- accessories_compat_layer 0.1.12
+	   \-- mixinsquared 0.3.4
+	- advancementdisable 1.0.0
+	- advancementplaques 1.6.8
+	- architectury 13.0.8
+	- athena 4.0.2
+	- balm 21.0.56
+	   \-- kuma_api 21.0.7
+	- beautify 2.0.0+1.21.1
+	- betterbeds 1.4.0
+	- betterf1 1.1
+	- betterf3 11.0.3
+	- betterthirdperson 1.9.0
+	- biome_replacer 2.1-hippo
+	- brb 1.10.0-rc5+1.21
+	- capture_xp 1.7.3-fabric-1.3.0
+	- carved_wood 1.8.2
+	   \-- cardinal-components-block 6.1.0
+	- catchindicator 1.4.1
+	- catchrate-display 2.7.8
+	- cloth-config 15.0.140
+	   \-- cloth-basic-math 0.6.1
+	- cobblecuisine 2.0.1
+	- cobbledollars 2.0.0+Beta-5.1+1.21.1
+	- cobblefurnies 1.0
+	- cobblemon 1.7.3+1.21.1
+	- cobblemon-additions 4.1.6
+	- cobblemon-battle-extras 1.8.30
+	- cobblemonbattlepositions 1.1.2
+	- cobblemonraiddens 0.7.6+1.21.1
+	- cobblenav 2.2.5
+	- cobbleversebadges 1.3
+	- cobbreeding 2.2.0
+	- comforts 9.0.5+1.21.1
+	   |-- cardinal-components-base 6.1.2
+	   |-- cardinal-components-entity 6.1.2
+	   \-- spectrelib 0.17.2+1.21
+	        |-- com_electronwill_night-config_core 3.8.0
+	        \-- com_electronwill_night-config_toml 3.8.0
+	- continuity 3.0.0+1.21
+	- controlling 19.0.5
+	- cozyhome 1.1.20
+	- customsplashscreen 2.2.0
+	- debugify 1.21.1+1.0
+	- defaultoptions 21.1.5
+	- entity_model_features 3.0.12
+	- entity_texture_features 7.0.9
+	- entityculling 1.9.5
+	   \-- trender 1.0.10
+	- euphoria_patcher 1.8.6-r5.7.1-fabric
+	- fabric-api 0.116.9+1.21.1
+	   |-- fabric-api-base 0.4.42+6573ed8c19
+	   |-- fabric-api-lookup-api-v1 1.6.72+7b3d111d19
+	   |-- fabric-biome-api-v1 13.0.31+d527f9fd19
+	   |-- fabric-block-api-v1 1.1.0+0bc3503219
+	   |-- fabric-block-view-api-v2 1.0.11+ebb2264e19
+	   |-- fabric-blockrenderlayer-v1 1.1.52+0af3f5a719
+	   |-- fabric-client-tags-api-v1 1.1.15+6573ed8c19
+	   |-- fabric-command-api-v1 1.2.49+f71b366f19
+	   |-- fabric-command-api-v2 2.2.28+6ced4dd919
+	   |-- fabric-commands-v0 0.2.66+df3654b319
+	   |-- fabric-content-registries-v0 8.0.19+b559734419
+	   |-- fabric-convention-tags-v1 2.1.6+7f945d5b19
+	   |-- fabric-convention-tags-v2 2.11.2+fa89716719
+	   |-- fabric-crash-report-info-v1 0.2.29+0af3f5a719
+	   |-- fabric-data-attachment-api-v1 1.4.6+5b36e0f719
+	   |-- fabric-data-generation-api-v1 20.2.35+37516cd619
+	   |-- fabric-dimensions-v1 4.0.1+65213ef819
+	   |-- fabric-entity-events-v1 1.8.0+2b27e0a419
+	   |-- fabric-events-interaction-v0 0.7.13+ba9dae0619
+	   |-- fabric-game-rule-api-v1 1.0.53+6ced4dd919
+	   |-- fabric-item-api-v1 11.2.0+3b3cb2e819
+	   |-- fabric-item-group-api-v1 4.1.7+def88e3a19
+	   |-- fabric-key-binding-api-v1 1.0.47+0af3f5a719
+	   |-- fabric-keybindings-v0 0.2.45+df3654b319
+	   |-- fabric-lifecycle-events-v1 2.6.0+0865547519
+	   |-- fabric-loot-api-v2 3.0.15+3f89f5a519
+	   |-- fabric-loot-api-v3 1.0.3+3f89f5a519
+	   |-- fabric-message-api-v1 6.0.14+8aaf3aca19
+	   |-- fabric-model-loading-api-v1 2.1.0+b4d813fc19
+	   |-- fabric-networking-api-v1 4.3.0+c7469b2119
+	   |-- fabric-object-builder-api-v1 15.2.1+40875a9319
+	   |-- fabric-particles-v1 4.0.2+6573ed8c19
+	   |-- fabric-recipe-api-v1 5.0.15+2475392c19
+	   |-- fabric-registry-sync-v0 5.3.1+e3eddc2119
+	   |-- fabric-renderer-api-v1 3.4.1+b4d813fc19
+	   |-- fabric-renderer-indigo 1.7.1+c705a49c19
+	   |-- fabric-renderer-registries-v1 3.2.69+df3654b319
+	   |-- fabric-rendering-data-attachment-v1 0.3.49+73761d2e19
+	   |-- fabric-rendering-fluids-v1 3.1.6+1daea21519
+	   |-- fabric-rendering-v0 1.1.72+df3654b319
+	   |-- fabric-rendering-v1 5.1.0+ab4c25a019
+	   |-- fabric-resource-conditions-api-v1 4.3.0+8dc279b119
+	   |-- fabric-resource-loader-v0 1.3.1+5b5275af19
+	   |-- fabric-screen-api-v1 2.0.25+8b68f1c719
+	   |-- fabric-screen-handler-api-v1 1.3.90+b559734419
+	   |-- fabric-sound-api-v1 1.0.23+6573ed8c19
+	   |-- fabric-transfer-api-v1 5.4.4+7b3d111d19
+	   \-- fabric-transitive-access-wideners-v1 6.2.0+45b9699719
+	- fabric-language-kotlin 1.13.9+kotlin.2.3.10
+	   |-- org_jetbrains_kotlin_kotlin-reflect 2.3.10
+	   |-- org_jetbrains_kotlin_kotlin-stdlib 2.3.10
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk7 2.3.10
+	   |-- org_jetbrains_kotlin_kotlin-stdlib-jdk8 2.3.10
+	   |-- org_jetbrains_kotlinx_atomicfu-jvm 0.31.0
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-core-jvm 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-coroutines-jdk8 1.10.2
+	   |-- org_jetbrains_kotlinx_kotlinx-datetime-jvm 0.7.1
+	   |-- org_jetbrains_kotlinx_kotlinx-io-bytestring-jvm 0.8.2
+	   |-- org_jetbrains_kotlinx_kotlinx-io-core-jvm 0.8.2
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-cbor-jvm 1.10.0
+	   |-- org_jetbrains_kotlinx_kotlinx-serialization-core-jvm 1.10.0
+	   \-- org_jetbrains_kotlinx_kotlinx-serialization-json-jvm 1.10.0
+	- fabricloader 0.18.4
+	   \-- mixinextras 0.5.0
+	- fancymenu 3.8.1
+	   |-- com_github_keksuccino_japng 0.5.3
+	   \-- com_github_rtyley_animated-gif-lib-for-java animated-gif-lib-1.7
+	- ferritecore 7.0.3
+	- fightorflight 0.10.7
+	- forgeconfigapiport 21.1.6
+	   |-- com_electronwill_night-config_core 3.8.0
+	   \-- com_electronwill_night-config_toml 3.8.0
+	- forgivingvoid 21.1.6
+	- fusion 1.2.12
+	- geckolib 4.8.3
+	- globalpacks 21.0.6
+	   |-- com_electronwill_night-config_core 3.8.0
+	   \-- com_electronwill_night-config_toml 3.8.0
+	- handcrafted 4.0.3
+	- highlight 3.0.0
+	- hugestructureblocks 1.1.6
+	- iceberg 1.3.2
+	- immediatelyfast 1.6.10+1.21.1
+	   \-- net_lenni0451_reflect 1.6.1+curseforge
+	- infinite-music 0.4.6
+	- interactic 0.2.3+1.21
+	- iris 1.8.8+mc1.21.1
+	   |-- io_github_douira_glsl-transformer 2.0.1
+	   |-- org_anarres_jcpp 1.4.14
+	   \-- org_antlr_antlr4-runtime 4.13.1
+	- java 21
+	- konkrete 1.9.9
+	- krypton 0.2.8
+	   \-- com_velocitypowered_velocity-native 3.3.0-SNAPSHOT
+	- legendarymonuments Cobbleverse
+	- lenientdeath 1.2.5+1.21.1
+	   |-- jackfredlib-base 1.4.0+1.21
+	   |-- jackfredlib-colour 1.1.0+1.21
+	   |-- jackfredlib-config 0.2.3+1.21
+	   |    |-- blue_endless_jankson 1.2.3
+	   |    |-- commons-io_commons-io 2.15.1
+	   |    \-- jackfredlib-base 1.4.0+1.21
+	   |-- jackfredlib-lying 0.5.5+1.21
+	   \-- server_translations_api 2.3.1+1.21-pre2
+	        \-- packet_tweaker 0.5.1+24w03b
+	- libjf 3.17.3
+	   |-- libjf-base 3.17.3
+	   |-- libjf-config-commands 3.17.3
+	   |-- libjf-config-core-v2 3.17.3
+	   |-- libjf-config-network-v0 3.17.3
+	   |-- libjf-config-ui-tiny 3.17.3
+	   |-- libjf-data-manipulation-v0 3.17.3
+	   |-- libjf-data-v0 3.17.3
+	   |-- libjf-mainhttp-v0 3.17.3
+	   |-- libjf-resource-pack-entry-widgets-v0 3.17.3
+	   |-- libjf-translate-v1 3.17.3
+	   |-- libjf-unsafe-v0 3.17.3
+	   \-- libjf-web-v1 3.17.3
+	- lithium 0.15.2+mc1.21.1
+	- lumymon 0.6.2
+	   \-- fabric-permissions-api-v0 0.3.1
+	- lumyrei 1.1.2
+	- mega_showdown 1.6.12+1.7.3+1.21.1
+	- melody 1.0.10
+	- midnightlib 1.7.5
+	- minecraft 1.21.1
+	- moarconcrete 1.3.1
+	- mobsbegone 0.0.7
+	- modernfix 5.25.1+mc1.21.1
+	- modmenu 11.0.3
+	   \-- placeholder-api 2.4.0-pre.2+1.21
+	- more_cobblemon_tweaks 1.3.3
+	- moreculling 1.0.6
+	   \-- conditional-mixin 0.6.3
+	- mousetweaks 2.26
+	- mr_cobblemon_journeymounts 1.7.2
+	- musicnotification 2.1.0
+	- nethermap 4.0.0-1.21.1
+	- netherportalfix 21.1.3
+	- notenoughanimations 1.11.3
+	   |-- transition 1.0.12
+	   \-- trender 1.0.10
+	- notenoughcrashes 4.4.9+1.21.1
+	- obc 1.3.0
+	- owo 0.12.15.4+1.21
+	   |-- io_wispforest_endec 0.1.5.1
+	   |-- io_wispforest_endec_gson 0.1.3.1
+	   |-- io_wispforest_endec_jankson 0.1.3.1
+	   \-- io_wispforest_endec_netty 0.1.2
+	- packetfixer 3.3.1
+	- paginatedadvancements 2.5.1
+	- particlerain 4.0.0-beta.5
+	- particular 1.1.2+1.21
+	- pasture-loot 1.0.5+1.21.1
+	- pingwheel 1.12.1
+	- platform 1.2.11.5
+	- playerxp 1.0.6+1.21.1
+	- pokeblocks 1.4.0-1.21.1
+	- rctapi 0.14.8-beta
+	- rctmod 0.17.6-beta
+	- rechiseled 1.2.3
+	- reeses-sodium-options 1.8.3+mc1.21.4
+	- repurposed_structures 7.5.18+1.21.1-fabric
+	- resourcefullib 3.0.12
+	   |-- com_teamresourceful_bytecodecs 1.1.2
+	   \-- com_teamresourceful_yabn 1.0.3
+	- resourcepackoverrides 21.1.0
+	- respackopts 4.11.3
+	   |-- io_gitlab_jfronny_muscript-all 2.0.0-SNAPSHOT
+	   \-- io_gitlab_jfronny_muscript-json 2.0.0-SNAPSHOT
+	- roughlyenoughitems 16.0.799
+	   \-- error_notifier 1.0.11
+	- safepastures 1.1.1+1.21.1
+	- searchables 1.0.2
+	- smart_particles 1.1.10
+	- sodium 0.6.13+mc1.21.1
+	- sodium-extra 0.6.0+mc1.21.1
+	- sodiumoptionsapi 1.0.10
+	- sophisticatedbackpacks 1.21.1-3.23.4.3.106
+	- sophisticatedcore 1.21.1-1.2.9.21.168
+	   |-- porting_lib_conditions 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_core 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_fluids 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_item_abilities 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_lazy_registration 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_level_events 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_loot 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_model_loader 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_render_types 3.1.0-beta.47+1.21.1
+	   |-- porting_lib_transfer 3.1.0-beta.47+1.21.1
+	   \-- team_reborn_energy 4.1.0
+	- sophisticatedstorage 1.21.1-1.3.7.9.139
+	- sound_physics_remastered 1.21.1-1.5.1
+	- soundsbegone 1.3.5
+	   \-- com_posthog_java_posthog 1.1.0
+	- stackdeobfuscator 1.4.3+08e71cc
+	   |-- net_fabricmc_mapping-io 0.6.1
+	   \-- stackdeobfuscator-common 1.4.3+08e71cc
+	- supermartijn642configlib 1.1.8
+	- supermartijn642corelib 1.1.20
+	- tim_core 1.7.3-fabric-1.31.0
+	- tmcraft 1.4.18+1.7.3
+	- toms_storage 2.3.0
+	   \-- cardinal-components-block 6.1.0
+	- tooltipfix 1.1.1-1.20
+	- trinkets 3.10.0
+	- vanillabackport 1.1.5.4.2
+	- villagerconfig 4.5.2
+	   \-- fiber 0.23.0-2
+	- waystones 21.1.28
+	- xaerominimap 25.3.10
+	   \-- xaerolib 1.1.0
+	- xaeroworldmap 1.40.11
+	   \-- xaerolib 1.1.0
+	- yet_another_config_lib_v3 3.8.1+1.21.1-fabric
+	   |-- com_twelvemonkeys_common_common-image 3.12.0
+	   |-- com_twelvemonkeys_common_common-io 3.12.0
+	   |-- com_twelvemonkeys_common_common-lang 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-core 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-metadata 3.12.0
+	   |-- com_twelvemonkeys_imageio_imageio-webp 3.12.0
+	   |-- org_quiltmc_parsers_gson 0.2.1
+	   \-- org_quiltmc_parsers_json 0.2.1
+	- zamega 1.5.4
+	- zoomify 2.15.1+1.21.1
+	   \-- com_akuleshov7_ktoml-core-jvm 0.7.1
+[00:54:40] [main/INFO]: SpongePowered MIXIN Subsystem Version=0.8.7 Source=file:/Users/manuelantunes/Library/Application%20Support/minecraft/libraries/net/fabricmc/sponge-mixin/0.17.0+mixin.0.8.7/sponge-mixin-0.17.0+mixin.0.8.7.jar Service=Knot/Fabric Env=CLIENT
+[00:54:40] [main/INFO]: Compatibility level set to JAVA_17
+[00:54:40] [main/INFO]: Compatibility level set to JAVA_21
+[00:54:40] [main/WARN]: Reference map 'beautify-refmap.json' for beautify.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'cobblemon-battle-extras-refmap.json' for cobblemon-battle-extras-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'cobblemon-battle-extras-common-refmap.json' for cobblemon-battle-extras.client.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'forgeconfigapiport.common.refmap.json' for forgeconfigapiport.common.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/INFO]: Option 'mixin.entity.collisions.fluid' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.entity.collisions.fluid=false'.
+[00:54:40] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_support' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_support=false'.
+[00:54:40] [main/INFO]: Option 'mixin.experimental.entity.block_caching.fluid_pushing' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.fluid_pushing=false'.
+[00:54:40] [main/INFO]: Option 'mixin.experimental.entity.block_caching.block_touching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.block_touching=false'.
+[00:54:40] [main/INFO]: Option 'mixin.experimental.entity.block_caching.suffocation' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching.suffocation=false'.
+[00:54:40] [main/INFO]: Option 'mixin.experimental.entity.block_caching' requires 'mixin.util.block_tracking=true' but found 'false'. Setting 'mixin.experimental.entity.block_caching=false'.
+[00:54:40] [main/INFO]: Loaded configuration file for Lithium: 150 options available, 0 override(s) found
+[00:54:40] [main/INFO]: Loaded configuration file for ModernFix 5.25.1+mc1.21.1: 65 options available, 0 override(s) found
+[00:54:40] [main/INFO]: Applying Nashorn fix
+[00:54:40] [main/INFO]: Configuring Minecraft's max.bg.threads option with 11 threads
+[00:54:40] [main/INFO]: Packet Fixer forge 1.20.5-1.21.X has been applied successfully.
+[00:54:40] [main/WARN]: Reference map 'particlerain.refmap.json' for particlerain.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'rechiseled.mixins.refmap.json' for rechiseled.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/INFO]: Loaded configuration file for Sodium: 43 options available, 1 override(s) found
+[00:54:40] [main/INFO]: Loaded configuration file for Sodium Extra: 36 options available, 0 override(s) found
+[00:54:40] [main/WARN]: Reference map 'supermartijn642configlib.mixins.refmap.json' for supermartijn642configlib.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'supermartijn642corelib.mixins.refmap.json' for supermartijn642corelib.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'villagerconfig.refmap.json' for villagerconfig-common.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'villagerconfig.refmap.json' for villagerconfig-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:40] [main/WARN]: Reference map 'yet_another_config_lib_v3.refmap.json' for yacl-fabric.mixins.json could not be read. If this is a development environment you can ignore this message
+[00:54:41] [main/WARN]: Error loading class: juuxel/adorn/block/variant/BlockVariantSets (java.lang.ClassNotFoundException: juuxel/adorn/block/variant/BlockVariantSets)
+[00:54:41] [main/WARN]: @Mixin target juuxel.adorn.block.variant.BlockVariantSets was not found mixins.cobblemon-common.json:invoker.AdornRegisterInvoker from mod cobblemon
+[00:54:41] [main/WARN]: Error loading class: eu/midnightdust/midnightcontrols/client/MidnightControlsClient (java.lang.ClassNotFoundException: eu/midnightdust/midnightcontrols/client/MidnightControlsClient)
+[00:54:41] [main/WARN]: Error loading class: dev/isxander/controlify/Controlify (java.lang.ClassNotFoundException: dev/isxander/controlify/Controlify)
+[00:54:41] [main/WARN]: Error loading class: dev/isxander/controlify/virtualmouse/VirtualMouseHandler (java.lang.ClassNotFoundException: dev/isxander/controlify/virtualmouse/VirtualMouseHandler)
+[00:54:41] [main/WARN]: Error loading class: dev/isxander/controlify/screenop/ScreenProcessor (java.lang.ClassNotFoundException: dev/isxander/controlify/screenop/ScreenProcessor)
+[00:54:41] [main/WARN]: Force disabled MC-122477 because it only applies to OS: LINUX
+[00:54:41] [main/WARN]: Error loading class: dev/tr7zw/skinlayers/render/CustomizableModelPart (java.lang.ClassNotFoundException: dev/tr7zw/skinlayers/render/CustomizableModelPart)
+[00:54:41] [main/WARN]: Error loading class: com/electronwill/nightconfig/core/io/IoUtils (java.lang.ClassNotFoundException: com/electronwill/nightconfig/core/io/IoUtils)
+[00:54:41] [main/WARN]: Error loading class: mezz/jei/library/gui/recipes/RecipeLayoutInputHandler (java.lang.ClassNotFoundException: mezz/jei/library/gui/recipes/RecipeLayoutInputHandler)
+[00:54:41] [main/WARN]: Error loading class: mezz/jei/gui/recipes/RecipeLayoutWithButtons$RecipeLayoutUserInputHandler (java.lang.ClassNotFoundException: mezz/jei/gui/recipes/RecipeLayoutWithButtons$RecipeLayoutUserInputHandler)
+[00:54:41] [main/WARN]: Force-disabling mixin 'features.render.world.sky.FogRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:54:41] [main/WARN]: Force-disabling mixin 'features.render.world.sky.ClientLevelMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:54:41] [main/WARN]: Force-disabling mixin 'features.render.world.sky.LevelRendererMixin' as rule 'mixin.features.render.world.sky' (added by mods [iris]) disables it and children
+[00:54:41] [main/WARN]: Error loading class: jeresources/api/util/BiomeHelper (java.lang.ClassNotFoundException: jeresources/api/util/BiomeHelper)
+[00:54:41] [main/INFO]: Registering config for libjf-translate-v1
+[00:54:41] [main/INFO]: Registering config for libjf-web-v1
+[00:54:41] [main/INFO]: Registering config for respackopts
+[00:54:41] [main/INFO]: Searching for graphics cards...
+[00:54:41] [main/WARN]: Error loading class: org/quiltmc/loader/api/plugin/ModContainerExt (java.lang.ClassNotFoundException: org/quiltmc/loader/api/plugin/ModContainerExt)
+[00:54:41] [main/WARN]: Error loading class: org/quiltmc/loader/impl/util/DefaultLanguageAdapter (java.lang.ClassNotFoundException: org/quiltmc/loader/impl/util/DefaultLanguageAdapter)
+[00:54:41] [main/INFO]: Initializing MixinExtras via com.llamalad7.mixinextras.service.MixinExtrasServiceImpl(version=0.5.0).
+[00:54:41] [main/INFO]: EuphoriaPatcher: Executing large-scale fruit sorting algorithms...
+[00:54:42] [main/INFO]: EuphoriaPatcher: EuphoriaPatches was successfully installed. Enjoy! -SpacEagle17
+[00:54:42] [main/INFO]: EuphoriaPatcher: Successfully updated shader config file to the latest version!
+[00:54:43] [Datafixer Bootstrap/INFO]: 226 Datafixer optimizations took 107 milliseconds
+[00:54:44] [main/WARN]: Method overwrite conflict for method_21740 in modernfix-common.mixins.json:perf.remove_biome_temperature_cache.BiomeMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.world.temperature_cache.BiomeMixin. Skipping method.
+[00:54:45] [main/INFO]: particular.mixins.json:InvokerViewerCountManager from mod particular->@Invoker[METHOD_PROXY]::invokeScheduleBlockTick(Lnet/minecraft/class_1937;Lnet/minecraft/class_2338;Lnet/minecraft/class_2680;)V should be static as its target is
+[00:54:45] [main/INFO]: Vanilla bootstrap took 1581 milliseconds
+[00:54:45] [Render thread/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, name=PROD]
+[00:54:45] [Render thread/INFO]: Setting user: ManuelAntunes
+[00:54:45] [Render thread/INFO]: Setting up compat modules for Accessories!
+[00:54:45] [Render thread/INFO]: Registered Trinkets Reloaded Listeners
+[00:54:45] [Render thread/INFO]: Registering book brb:brewing_stand
+[00:54:45] [Render thread/INFO]: Registering book brb:smithing_table
+[00:54:46] [Render thread/INFO]: Registering Mod Items for carved_wood
+[00:54:46] [Render thread/INFO]: Registering Mod Blocks for carved_wood
+[00:54:46] [Render thread/INFO]: EveryCompat module is not loaded
+[00:54:46] [Render thread/INFO]: Registering Recipe Serializers for carved_wood
+[00:54:46] [Render thread/INFO]: [CatchRateDisplay] Fabric common init
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Loaded config in memory!
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Registering Effects...
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Registering Blocks...
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Registering Items...
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Injecting Loot Tables...
+[00:54:46] [Render thread/INFO]: CobbleCuisine >> Up and running! Time spent: 31.79ms
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobbledollars:cobble_merchant
+[00:54:46] [Render thread/INFO]: Registering C2S receiver with id cobblefurnies:craft_recipe
+[00:54:46] [Render thread/INFO]: Registering C2S receiver with id cobblefurnies:toggle_stove_lid
+[00:54:46] [Render thread/INFO]: Registering S2C receiver with id cobblefurnies:craftable_recipes_sync
+[00:54:46] [Render thread/INFO]: Booting LaxPermissionValidator, permissions will be checked using Minecrafts permission level system, see https://minecraft.fandom.com/wiki/Permission_level
+[00:54:46] [Render thread/INFO]: Launching Cobblemon 1.7.3 
+[00:54:46] [Render thread/INFO]: Booting FabricPermissionValidator, permissions will be checked using fabric-permissions-api, see https://github.com/lucko/fabric-permissions-api
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:pokemon
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:empty_pokeball
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:boat
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:chest_boat
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:poke_bobber
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:generic_bedrock
+[00:54:46] [Render thread/ERROR]: No data fixer registered for cobblemon:npc
+[00:54:47] [Render thread/INFO]: Starting the Best Spawner...
+[00:54:47] [Render thread/INFO]: Loaded 7 spawning condition types.
+[00:54:47] [Render thread/INFO]: Loaded 6 spawnable position types.
+[00:54:47] [Render thread/INFO]: Loaded 3 spawn detail types.
+[00:54:47] [Cobblemon Showdown/INFO]: Starting showdown service...
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/moves.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/battle-actions.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/pokemons.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/abilities.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/sim/side.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/data/conditions.js
+[00:54:47] [Cobblemon Showdown/INFO]: Loaded fallback file: ./showdown/index.js
+[00:54:47] [Cobblemon Showdown/INFO]: All files are ready!
+[00:54:48] [Cobblemon Showdown/INFO]: Showdown has been started!
+[00:54:48] [Render thread/INFO]: Note: Cobblemon data registries are only loaded once per server instance as Pokémon species are not safe to reload.
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/custom_type registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/custom_status registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/moves registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/ability registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/conditions registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/held_items registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/typecharts registry
+[00:54:48] [Render thread/INFO]: Registered the mega_showdown:mega_showdown/showdown/scripts registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:molang registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:species_features registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:global_species_features registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:species_feature_assignments registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:action_effects registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:moves registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:abilities registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:behaviours registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:species registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:species_additions registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:pokeballs registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:properties_tab_completion registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:spawn_detail_presets registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:spawn_rules registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:mechanics registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:bag_items registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:held_items registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:dialogues registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:natural_materials registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:fossils registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:npc_preset registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:npc registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:dex_entries registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:dex_entry_additions registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:dexes registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:dex_additions registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:cosmetic_items registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:callbacks registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:unlockable_pc_box_wallpapers registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:marks registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:starters registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:spawn_pool_world registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:pokerods registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:berries registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:seasonings registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:pokemon_interactions registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:spawn_bait_effects registry
+[00:54:48] [Render thread/INFO]: Registered the cobblemon:ride_settings registry
+[00:54:48] [Render thread/INFO]: Datagen: LootTableScanner disabled (set enableLootScan=true to enable).
+[00:54:48] [Render thread/INFO]: Datagen: ItemScanner disabled (set enableItemScan=true to enable).
+[00:54:48] [Render thread/INFO]: Mod compatibility check results: {cobblepedia=false, fightorflight=true, cobblenav=true, sophisticatedbackpacks=true, waystones=true, cobbledollars=true, travelersbackpack=false}
+[00:54:48] [Render thread/INFO]: Loaded lootRollMultiplierPercent = 64.0%
+[00:54:48] [Render thread/INFO]: ModifyLootTables initialized; loaded 11 configured tables
+[00:54:48] [Render thread/INFO]: LootRollScaler initialized
+[00:54:48] [Render thread/INFO]: Cobblemon Additions mod initialized successfully.
+[00:54:48] [Render thread/INFO]: Initializing Cobblemon Battle Positions
+[00:54:48] [Render thread/INFO]: Position blocks registered
+[00:54:48] [Render thread/INFO]: Creative tab registered
+[00:54:48] [Render thread/INFO]: Cobblemon Battle Positions ready
+[00:54:48] [Render thread/INFO]: Initialising cobblemonraiddens
+[00:54:48] [Render thread/INFO]: Registered the cobblenav:biome_platforms registry
+[00:54:48] [Render thread/INFO]: Registering items
+[00:54:48] [Render thread/INFO]: Registering data components
+[00:54:48] [Render thread/INFO]: Registering Mod Items for cozyhome
+[00:54:48] [Render thread/INFO]: Registering ModBlocks for cozyhome
+[00:54:48] [Render thread/INFO]: Registering block entities for cozyhome
+[00:54:48] [Render thread/INFO]: Registering Item Groups for cozyhome
+[00:54:48] [Render thread/INFO]: Registering Sounds for cozyhome
+[00:54:48] [Render thread/INFO]: Registering Mod Data Components for cozyhome
+[00:54:48] [Render thread/INFO]: Enabled 58 bug fixes: [MC-577, MC-2025, MC-4490, MC-7569, MC-8187, MC-12829, MC-22882, MC-30391, MC-46766, MC-55347, MC-69216, MC-79545, MC-80859, MC-88371, MC-89146, MC-90683, MC-93018, MC-93384, MC-100991, MC-105068, MC-108948, MC-111516, MC-112730, MC-116379, MC-119417, MC-119754, MC-121706, MC-121903, MC-122477, MC-122627, MC-127970, MC-129909, MC-132878, MC-135971, MC-143474, MC-155509, MC-159163, MC-160095, MC-165381, MC-176559, MC-179072, MC-183776, MC-183990, MC-197260, MC-199467, MC-200418, MC-206922, MC-215530, MC-215531, MC-217716, MC-223153, MC-224729, MC-227169, MC-231097, MC-231743, MC-232869, MC-237493, MC-263865]
+[00:54:48] [Render thread/INFO]: Successfully Debugify'd your game!
+[00:54:48] [Render thread/INFO]: [FANCYMENU] Loading v3.8.1 in client-side mode on FABRIC!
+[00:54:48] [Render thread/INFO]: Hello Fabric world from Fight or Flight!
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:tracing_bullet
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:arrow_projectile
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:bullet_projectile
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:spike_projectile
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:floating_spike_projectile
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:sticky_web
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:tornado
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:whirlpool
+[00:54:48] [Render thread/ERROR]: No data fixer registered for fightorflight:magic_effect
+[00:54:48] [Render thread/INFO]: Registering C2S receiver with id fightorflight:send_command
+[00:54:48] [Render thread/INFO]: Registering C2S receiver with id fightorflight:send_move_slot
+[00:54:48] [Render thread/INFO]: Registering C2S receiver with id fightorflight:start_battle
+[00:54:48] [Render thread/INFO]: Registering S2C receiver with id fightorflight:start_battle_request
+[00:54:49] [Render thread/ERROR]: No data fixer registered for handcrafted
+[00:54:49] [Render thread/INFO]: Huge Structure Blocks is now making your structure blocks even bigger!
+[00:54:49] [Render thread/INFO]: New structure size = 512
+[00:54:49] [Render thread/INFO]: Setting up file watchers
+[00:54:49] [Render thread/INFO]: [KONKRETE] Loading v1.9.9 in client-side mode on FABRIC!
+[00:54:49] [Render thread/INFO]: ---------------------------
+[00:54:49] [Render thread/INFO]: KONKRETE SHIPS AND USES THE FOLLOWING LIBRARIES:
+[00:54:49] [Render thread/INFO]:  
+[00:54:49] [Render thread/INFO]: Open Imaging Copyright © 2014 Dhyan Blum.
+[00:54:49] [Render thread/INFO]: Open Imaging is licensed under Apache-2.0.
+[00:54:49] [Render thread/INFO]:  
+[00:54:49] [Render thread/INFO]: JsonPath Copyright © 2017 Jayway.
+[00:54:49] [Render thread/INFO]: JsonPath is licensed under Apache-2.0.
+[00:54:49] [Render thread/INFO]:  
+[00:54:49] [Render thread/INFO]: Json-smart Copyright © netplex.
+[00:54:49] [Render thread/INFO]: Json-smart is licensed under Apache-2.0.
+[00:54:49] [Render thread/INFO]:  
+[00:54:49] [Render thread/INFO]: Exp4j Copyright © Frank Asseg.
+[00:54:49] [Render thread/INFO]: Exp4j is licensed under Apache-2.0. https://github.com/fasseg/exp4j
+[00:54:49] [Render thread/INFO]: ---------------------------
+[00:54:49] [Render thread/INFO]: [KONKRETE] Server-side modules initialized and ready to use!
+[00:54:49] [Render thread/INFO]: Compression will use libdeflate (macOS ARM64 / Apple Silicon), encryption will use native (macOS ARM64 / Apple Silicon)
+[00:54:49] [Render thread/INFO]: Initializing Legendary Monuments mod!
+[00:54:49] [Render thread/INFO]: Registering mod entities for legendarymonuments
+[00:54:49] [Render thread/INFO]: Registered alternative Distortion World chunk generator
+[00:54:49] [Render thread/INFO]: Registering Distortion World dimension
+[00:54:49] [Render thread/INFO]: Registering structures for map discovery
+[00:54:49] [Render thread/INFO]: Registered Distortion Sign Block Entities
+[00:54:49] [Render thread/INFO]: Registering Block Entities for legendarymonuments
+[00:54:49] [Render thread/INFO]: Registered Legendary Pokemon Pedestal Block Entities
+[00:54:49] [Render thread/INFO]: Registered Eternatus Cocoon Block Entity
+[00:54:49] [Render thread/INFO]: Registering world generation features...
+[00:54:49] [Render thread/INFO]: Registered stake feature
+[00:54:49] [Render thread/INFO]: Registering Block Entities for legendarymonuments
+[00:54:49] [Render thread/INFO]: Registered Legendary Pokemon Pedestal Block Entities
+[00:54:49] [Render thread/INFO]: Registered Eternatus Cocoon Block Entity
+[00:54:49] [Render thread/INFO]: Registered stake feature
+[00:54:49] [Render thread/INFO]: Registered stake placements for all nether biomes
+[00:54:49] [Render thread/INFO]: Registering ore generation...
+[00:54:49] [Render thread/INFO]: Registering ModPlacedFeatures for legendarymonuments
+[00:54:49] [Render thread/INFO]: Registering Galar Particle ore placed features
+[00:54:49] [Render thread/INFO]: Applying ore generation to biomes...
+[00:54:49] [Render thread/INFO]: Registering ore generation features...
+[00:54:49] [Render thread/INFO]: Adding Galar Particle ore features to biomes
+[00:54:49] [Render thread/INFO]: Successfully registered Galar Particle ore features
+[00:54:49] [Render thread/INFO]: Legendary Monuments mod initialization complete!
+[00:54:49] [Render thread/INFO]: DETECTED RAM: 16384 MB
+[00:54:49] [Render thread/INFO]: Registering Custom Recipes for lumymon
+[00:54:49] [Render thread/INFO]: LumyMon v0.6.2 - Made by LUMYVERSE
+[00:54:49] [Render thread/INFO]: Registering C2S receiver with id mega_showdown:mega_evo
+[00:54:49] [Render thread/INFO]: Registering C2S receiver with id mega_showdown:ultra_burst
+[00:54:49] [Render thread/INFO]: Registering C2S receiver with id mega_showdown:secret_sword_move_swap
+[00:54:49] [Render thread/INFO]: [MELODY] Loading v1.0.10 on FABRIC...
+[00:54:49] [Render thread/INFO]: Registering ModBlocks for moarconcrete
+[00:54:49] [Render thread/INFO]: We don't have to worry about people re-inventing Venezuela glisco, that's their problem for integrating the Bourgeoisie into their pack
+[00:54:49] [Render thread/INFO]: [Ping-Wheel] Init
+[00:54:49] [Render thread/INFO]: [Ping-Wheel] Loaded ServerConfig(defaultChannelMode=auto, playerTrackingEnabled=true, msToRegenerate=1000, rateLimit=5)
+[00:54:49] [Render thread/INFO]: Registering ItemGroups for pokeblocks
+[00:54:49] [Render thread/INFO]: Registering ModItems for pokeblocks
+[00:54:49] [Render thread/INFO]: Registering ModBlocks for pokeblocks
+[00:54:49] [Render thread/INFO]: Registering mod entities for pokeblocks
+[00:54:49] [Render thread/ERROR]: No data fixer registered for trainer
+[00:54:49] [Render thread/ERROR]: No data fixer registered for trainer_association
+[00:54:50] [Render thread/INFO]: [REI] Config loaded
+[00:54:50] [ToggleableConfigWatchService/INFO]: Registering config for libjf-config-core-v2
+[00:54:50] [ToggleableConfigWatchService/INFO]: Created config watch service
+[00:54:50] [Render thread/INFO]: Registering S2C receiver with id roughlyenoughitems:request_tags_s2c
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:request_tags_c2s
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultPlugin [roughlyenoughitems] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultRuntimePlugin [roughlyenoughitems] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedbackpacks] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedcore] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedstorage] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider AccessoriesClientREIPlugin [accessories] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider CobbleFurniesREIClient [cobblefurnies] for REIPlugin
+[00:54:50] [Render thread/WARN]: Error loading class: mezz/jei/api/runtime/IRecipesGui (java.lang.ClassNotFoundException: mezz/jei/api/runtime/IRecipesGui)
+[00:54:50] [Render thread/WARN]: Error loading class: mezz/jei/api/runtime/IJeiRuntime (java.lang.ClassNotFoundException: mezz/jei/api/runtime/IJeiRuntime)
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider LumyREI [lumyrei] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider OwoReiPlugin [owo] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider ChiselingREIPlugin [rechiseled] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultClientPlugin [roughlyenoughitems] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultClientRuntimePlugin [roughlyenoughitems] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider HideIngredientsFromTagsPlugin [roughlyenoughitems] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedbackpacks] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedcore] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedstorage] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIPlugin [toms_storage] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider TrinketsREIPlugin [trinkets] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider RoughlyEnoughItemsIntegration [waystones] for REIPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultPlugin [roughlyenoughitems] for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider DefaultRuntimePlugin [roughlyenoughitems] for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedbackpacks] for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedcore] for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider REIServerCompat [sophisticatedstorage] for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider FabricFluidAPISupportPlugin for REIServerPlugin
+[00:54:50] [Render thread/INFO]: [REI] Registered plugin provider FabricFluidAPISupportPlugin for REIPlugin
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:delete_item
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:create_item
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:create_item_grab
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:create_item_hotbar
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:move_items
+[00:54:50] [Render thread/INFO]: Registering C2S receiver with id roughlyenoughitems:move_items_new
+[00:54:50] [Render thread/ERROR]: No data fixer registered for 
+[00:54:50] [Render thread/INFO]: Creating asynchronous mapping cache executor...
+[00:54:50] [Mappings Cache Thread #1/INFO]: Verifying cache of yarn mappings...
+[00:54:50] [Mappings Cache Thread #1/INFO]: Latest build for yarn is already cached (0 hour(s) ago, refresh in 48 hour(s))
+[00:54:50] [Mappings Cache Thread #1/INFO]: Mappings for yarn build 1.21.1+build.3 are already downloaded
+[00:54:50] [Mappings Cache Thread #1/INFO]: Verified cache of yarn mappings (took 1ms)
+[00:54:50] [Mappings Cache Thread #1/INFO]: Parsing yarn mappings...
+[00:54:51] [Mappings Cache Thread #1/INFO]: Parsed yarn mappings (took 76ms)
+[00:54:51] [Mappings Cache Thread #1/INFO]: Caching yarn mappings...
+[00:54:51] [Mappings Cache Thread #1/INFO]: Cached yarn mappings (took 14ms)
+[00:54:51] [Mappings Cache Thread #1/INFO]: Cached mappings have been built (took 92ms)
+[00:54:51] [Mappings Cache Thread #1/INFO]:   Classes: 7535
+[00:54:51] [Mappings Cache Thread #1/INFO]:   Methods: 27638
+[00:54:51] [Mappings Cache Thread #1/INFO]:   Fields: 32194
+[00:54:51] [ForkJoinPool.commonPool-worker-1/INFO]: Shutting down asynchronous mapping cache executor...
+[00:54:51] [ForkJoinPool.commonPool-worker-1/INFO]: Injecting into root logger...
+[00:54:51] [Render thread/INFO]: Tom's Storage Setup starting
+[00:54:51] [Render thread/ERROR]: No data fixer registered for creaking
+[00:54:51] [Render thread/ERROR]: No data fixer registered for happy_ghast
+[00:54:51] [Render thread/ERROR]: No data fixer registered for pale_oak_boat
+[00:54:51] [Render thread/ERROR]: No data fixer registered for pale_oak_chest_boat
+[00:54:51] [Render thread/WARN]: @Inject(@At("INVOKE")) Shift.BY=2 on accessories_compat_layer-trinkets.mixins.json:client.LivingEntityRendererMixin from mod accessories_compat_layer::handler$zfe000$accessories_compat_layer$tclayer$toggleOnEntityAccessoriesToCosmeticLookup exceeds the maximum allowed value: 0. Increase the value of maxShiftBy to suppress this warning.
+[00:54:51] [Render thread/INFO]: Zamega Mod 正在初始化!
+[00:54:51] [Render thread/INFO]: Registering S2C receiver with id architectury:spawn_entity_packet
+[00:54:51] [Render thread/INFO]: [BetterF3] Loading...
+[00:54:51] [Render thread/INFO]: [BetterF3] All done!
+[00:54:51] [Render thread/INFO]: [CatchRateDisplay] Fabric client init v2.7.8
+[00:54:51] [Render thread/INFO]: Initializing Cobblemon client
+[00:54:51] [Render thread/INFO]: Registering Pokémon renderer
+[00:54:51] [Render thread/INFO]: Registering PokéBall renderer
+[00:54:51] [Render thread/INFO]: Registering Boat renderer
+[00:54:51] [Render thread/INFO]: Registering Boat with Chest renderer
+[00:54:51] [Render thread/INFO]: Registering Generic Bedrock renderer
+[00:54:51] [Render thread/INFO]: Registering Generic Bedrock Entity renderer
+[00:54:51] [Render thread/INFO]: Registering PokeRod Bobber renderer
+[00:54:51] [Render thread/INFO]: Registering NPC renderer
+[00:54:51] [Render thread/INFO]: Registering custom BuiltinItemRenderers
+[00:54:51] [Render thread/INFO]: Cobblemon Additions client initialized.
+[00:54:51] [Render thread/INFO]: Registering ModBlockEntityModels for cozyhome
+[00:54:51] [Render thread/WARN]: Method overwrite conflict for getChildren in accessories-common.mixins.json:client.ModelPartAccessor from mod accessories, previously written by com.cobblemon.mod.common.mixin.client.ModelPartMixin. Skipping method.
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-577
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-2025
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-4490
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-7569
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-8187
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-12829
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-22882
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-30391
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-46766
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-55347
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-59810
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-69216
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-79545
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-80859
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-88371
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-89146
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-90683
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-93018
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-93384
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-100991
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-105068
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-108948
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-111516
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-112730
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-116379
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-119417
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-119754
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-121706
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-121903
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-122477
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-122627
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-127970
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-129909
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-132878
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-135971
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-143474
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-155509
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-159163
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-160095
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-165381
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-176559
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-179072
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-183776
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-183990
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-197260
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-199467
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-200418
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-206922
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-215530
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-215531
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-217716
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-223153
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-224729
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-227169
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-231097
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-231743
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-232869
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-237493
+[00:54:51] [Render thread/INFO]: Caching description for bug MC-263865
+[00:54:51] [Render thread/INFO]: [ETF]: Modifying ETF Render State constructor because: for EMF
+[00:54:51] [Render thread/INFO]: Loading Entity Model Features, is this 'EPF' in the room with us now?
+[00:54:51] [Render thread/INFO]: [ETF]: 6 new ETF Random Properties registered by entity_model_features
+[00:54:51] [Render thread/INFO]: Loading Entity Texture Features, did you know this mod was made because I missed the glowing drowned textures in the Fresh animations addons.
+[00:54:51] [Render thread/INFO]: [Indigo] Different rendering plugin detected; not applying Indigo.
+[00:54:52] [Render thread/INFO]: Krypton is now accelerating your Minecraft client's networking stack 🚀
+[00:54:52] [Render thread/INFO]: Note that Krypton is most effective on servers, not the client.
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id mega_showdown:interaction_wheel_packet
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id mega_showdown:config_sync
+[00:54:52] [Render thread/WARN]: Using Cloth Config GUI
+[00:54:52] [Render thread/INFO]: Starting MoreCobblemonTweaks
+[00:54:52] [Render thread/INFO]: >> Cobbreeding support enabled!
+[00:54:52] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Main.initialize()
+[00:54:52] [Render thread/INFO]: [STDOUT]: [Mouse Tweaks] Initialized.
+[00:54:52] [Render thread/INFO]: I am quite particular about the effects I choose to add :3
+[00:54:52] [Render thread/INFO]: [Ping-Wheel] Loaded ClientConfig(pingVolume=100, pingDuration=7, pingDistance=2048, correctionPeriod=1.0, itemIconVisible=true, directionIndicatorVisible=true, playerInfoMode=hold, teamColorMode=full, pingSize=100, channel=, serverChannels={}, removeRadius=10, raycastDistance=1024, safeZoneLeft=5, safeZoneRight=5, safeZoneTop=5, safeZoneBottom=60)
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id rctmod:player_state
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id rctmod:trainer_manager
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id rctmod:target_trainer
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider AccessoriesClientREIPlugin [accessories] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider CobbleFurniesREIClient [cobblefurnies] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider LumyREI [lumyrei] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider OwoReiPlugin [owo] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider ChiselingREIPlugin [rechiseled] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider DefaultClientPlugin [roughlyenoughitems] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider DefaultClientRuntimePlugin [roughlyenoughitems] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider HideIngredientsFromTagsPlugin [roughlyenoughitems] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedbackpacks] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedcore] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider REIClientCompat [sophisticatedstorage] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider REIPlugin [toms_storage] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider TrinketsREIPlugin [trinkets] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: [REI] Registered plugin provider RoughlyEnoughItemsIntegration [waystones] for REIClientPlugin
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id roughlyenoughitems:ci_msg
+[00:54:52] [Render thread/INFO]: Registering S2C receiver with id roughlyenoughitems:og_not_enough
+[00:54:52] [Render thread/INFO]: Reloading reverb parameters
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest.close
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest.open
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest_oxidized.close
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest_oxidized.open
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest_weathered.close
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_chest_weathered.open
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_golem_statue.break
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_golem_statue.fall
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_golem_statue.hit
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_golem_statue.place
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:block.copper_golem_statue.step
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.death
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.hurt
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.item_drop
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.item_no_drop
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.no_item_get
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.no_item_no_get
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.shear
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.spawn
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.spin
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem.step
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_become_statue
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_oxidized.death
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_oxidized.hurt
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_oxidized.spin
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_oxidized.step
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_weathered.death
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_weathered.hurt
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_weathered.spin
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: minecraft:entity.copper_golem_weathered.step
+[00:54:52] [Render thread/INFO]: Unknown sound in sound rate config: lumymon:music.distortion
+[00:54:52] [Render thread/INFO]: [STDOUT]: [LibGui] Initializing Client...
+[00:54:52] [Render thread/INFO]: Registering common data for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Registering client data for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Loading primary common config for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Loading server config profiles for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Loading primary client config for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Loading client config profiles for channel xaerolib:main!
+[00:54:52] [Render thread/INFO]: Loading XaeroLib common 1/2!
+[00:54:52] [Render thread/INFO]: Loading XaeroLib client 1/2!
+[00:54:53] [Render thread/WARN]: io exception while checking patreon: Connect timed out
+[00:54:53] [Render thread/INFO]: Registering common data for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Registering client data for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Loading primary common config for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Loading server config profiles for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Loading primary client config for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Loading client config profiles for channel xaerominimap:main!
+[00:54:53] [Render thread/INFO]: Loading Xaero's Minimap - Stage 1/2
+[00:54:53] [Render thread/INFO]: Backing up Xaero's minimap data...
+[00:54:53] [Render thread/INFO]: Done backing up Xaero's minimap data!
+[00:54:53] [Render thread/INFO]: Registering common data for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Registering client data for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Loading primary common config for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Loading server config profiles for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Loading primary client config for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Loading client config profiles for channel xaeroworldmap:main!
+[00:54:53] [Render thread/INFO]: Loading Xaero's World Map - Stage 1/2
+[00:54:54] [Render thread/INFO]: Deserializing YACLConfig from '/Users/manuelantunes/Library/Application Support/minecraft/versions/Minecraft-Dos-Crias/config/yacl.json5'
+[00:54:54] [Render thread/ERROR]: Registry 'minecraft:wolf_sound_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'minecraft:cow_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'minecraft:chicken_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'minecraft:pig_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'vanillabackport:frog_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'vanillabackport:wolf_variant' was empty after loading
+[00:54:54] [Render thread/ERROR]: Registry 'vanillabackport:cat_variant' was empty after loading
+[00:54:54] [Render thread/INFO]: options.txt already exists - last modified 1776570879377
+[00:54:54] [Render thread/INFO]: Loaded default options for extra-folder
+[00:54:54] [Render thread/INFO]: Backend library: LWJGL version 3.3.3-snapshot
+[00:54:55] [Render thread/INFO]: OpenGL Vendor: Apple
+[00:54:55] [Render thread/INFO]: OpenGL Renderer: Apple M4 Pro
+[00:54:55] [Render thread/INFO]: OpenGL Version: 4.1 Metal - 89.4
+[00:54:55] [Render thread/INFO]: Initializing ImmediatelyFast 1.6.10+1.21.1 on Apple M4 Pro (Apple) with OpenGL 4.1 Metal - 89.4
+[00:54:55] [Render thread/WARN]: Apple GPU detected. Disabling fast buffer upload.
+[00:54:55] [Render thread/INFO]: Found Iris 1.8.8+mc1.21.1. Enabling compatibility.
+[00:54:56] [Render thread/INFO]: Debug functionality is disabled.
+[00:54:56] [Render thread/INFO]: DSA support not detected.
+[00:54:56] [Render thread/INFO]: EuphoriaPatcher: Added Euphoria Patches defines to Iris
+[00:54:56] [Render thread/INFO]: Profile: Custom (+66 options changed by user)
+[00:54:57] [Render thread/INFO]: Using shaderpack: COBBLEVERSE - Shaders
+[00:54:57] [Render thread/INFO]: Hardware information:
+[00:54:57] [Render thread/INFO]: CPU: 14x Apple M4 Pro
+[00:54:57] [Render thread/INFO]: GPU: Apple M4 Pro (Supports OpenGL 4.1 Metal - 89.4)
+[00:54:57] [Render thread/INFO]: OS: Mac OS X (15.5)
+[00:54:57] [Render thread/INFO]: [FANCYMENU] Registering resource reload listener..
+[00:54:57] [Render thread/INFO]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_trialAvailable_FancyMenu()Z should be static as its target is
+[00:54:57] [Render thread/INFO]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnreadNews_FancyMenu()Z should be static as its target is
+[00:54:57] [Render thread/INFO]: fancymenu.mixins.json:client.IMixinRealmsNotificationsScreen from mod fancymenu->@Accessor[FIELD_GETTER]::get_hasUnseenNotifications()Z should be static as its target is
+[00:54:58] [Render thread/INFO]: Reloading ResourceManager: vanilla, fabric, accessories, accessories_compat_layer, advancementdisable, advancementplaques, balm, beautify, betterbeds, betterf1, betterf3, betterthirdperson, brb, cardinal-components-base, cardinal-components-block, cardinal-components-entity, carved_wood, catchindicator, catchrate-display, cloth-config, cobblecuisine, cobbledollars, cobblefurnies, cobblemon, cobblemon-additions, cobblemon-battle-extras, cobblemonbattlepositions, cobblemonraiddens, cobblenav, cobbleversebadges, cobbreeding, comforts, conditional-mixin, continuity, controlling, cozyhome, customsplashscreen, debugify, defaultoptions, entity_model_features, entity_texture_features, entityculling, fabric-api, fabric-api-base, fabric-api-lookup-api-v1, fabric-biome-api-v1, fabric-block-api-v1, fabric-block-view-api-v2, fabric-blockrenderlayer-v1, fabric-client-tags-api-v1, fabric-command-api-v1, fabric-command-api-v2, fabric-commands-v0, fabric-content-registries-v0, fabric-convention-tags-v1, fabric-convention-tags-v2, fabric-crash-report-info-v1, fabric-data-attachment-api-v1, fabric-data-generation-api-v1, fabric-dimensions-v1, fabric-entity-events-v1, fabric-events-interaction-v0, fabric-game-rule-api-v1, fabric-item-api-v1, fabric-item-group-api-v1, fabric-key-binding-api-v1, fabric-keybindings-v0, fabric-language-kotlin, fabric-lifecycle-events-v1, fabric-loot-api-v2, fabric-loot-api-v3, fabric-message-api-v1, fabric-model-loading-api-v1, fabric-networking-api-v1, fabric-object-builder-api-v1, fabric-particles-v1, fabric-recipe-api-v1, fabric-registry-sync-v0, fabric-renderer-api-v1, fabric-renderer-indigo, fabric-renderer-registries-v1, fabric-rendering-data-attachment-v1, fabric-rendering-fluids-v1, fabric-rendering-v0, fabric-rendering-v1, fabric-resource-conditions-api-v1, fabric-resource-loader-v0, fabric-screen-api-v1, fabric-screen-handler-api-v1, fabric-sound-api-v1, fabric-transfer-api-v1, fabric-transitive-access-wideners-v1, fabricloader, fancymenu, fightorflight, forgeconfigapiport, forgivingvoid, fusion, globalpacks, handcrafted, highlight, hugestructureblocks, immediatelyfast, infinite-music, interactic, iris, jackfredlib-base, jackfredlib-colour, jackfredlib-config, jackfredlib-lying, konkrete, krypton, legendarymonuments, lenientdeath, libjf, libjf-config-core-v2, libjf-config-network-v0, libjf-config-ui-tiny, libjf-data-v0, libjf-translate-v1, libjf-web-v1, lithium, lumymon, lumyrei, mega_showdown, midnightlib, moarconcrete, modernfix, modmenu, more_cobblemon_tweaks, moreculling, mr_cobblemon_journeymounts, musicnotification, nethermap, netherportalfix, notenoughanimations, notenoughcrashes, obc, owo, paginatedadvancements, particlerain, particular, pingwheel, pokeblocks, porting_lib_conditions, porting_lib_core, porting_lib_fluids, porting_lib_item_abilities, porting_lib_lazy_registration, porting_lib_level_events, porting_lib_loot, porting_lib_model_loader, porting_lib_render_types, porting_lib_transfer, rctmod, rechiseled, reeses-sodium-options, repurposed_structures, resourcepackoverrides, respackopts, roughlyenoughitems, safepastures, searchables, sodium, sodium-extra, sodiumoptionsapi, sophisticatedbackpacks, sophisticatedcore, sophisticatedstorage, sound_physics_remastered, soundsbegone, spectrelib, stackdeobfuscator, stackdeobfuscator-common, supermartijn642corelib, team_reborn_energy, tim_core, tmcraft, toms_storage, tooltipfix, trender, trinkets, vanillabackport, villagerconfig, waystones, xaerolib, xaerominimap, xaeroworldmap, yet_another_config_lib_v3, zamega, zoomify, cobbreeding:pasturefix, highlight:highlight_extended, betterbeds:fancyconnectedbeds, continuity:default, continuity:glass_pane_culling_fix, cobbreeding:coloredeggs, file/Comforts Modernized - V1.1.zip, file/Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip, file/Cobblemon 3D Poké Rods 1.0.zip, file/Cobblemon Interface Modded v1.9.4.zip, vanillabackport:freshly_animated, cobblemon:gyaradosjump, cobblemon:uniqueshinyforms, mega_showdown:gyaradosjumpingmega, cobblemon:regionbiasforms, mega_showdown:regionbiasmsd, file/CCCC-1.7.3.zip, file/CurseForge RP.zip, file/FreshAnimations_v1.10.3.zip, file/-1.21.2 Fresh Moves v3.1 (With Animated Eyes).zip, file/COBBLEVERSE Soundtrack.zip, file/COBBLEVERSE RCTmod RP.zip, file/COBBLEVERSE RP [CF].zip
+[00:54:58] [Worker-ResourceReload-0/INFO]: Found unifont_all_no_pua-15.1.05.hex, loading
+[00:54:58] [Render thread/INFO]: Loaded 35 custom rendering entries
+[00:54:58] [Render thread/INFO]: Loaded 0 custom layer data
+[00:54:58] [Worker-ResourceReload-9/WARN]: File cobblemon:sounds/pokemon/ponyta/galarian_ponyta_cry.ogg does not exist, cannot add it to event cobblemon:pokemon.ponyta_galar.cry
+[00:54:58] [Worker-ResourceReload-9/WARN]: File cobblemon:sounds/pokemon/latias_cry.ogg does not exist, cannot add it to event cobblemon:pokemon.latias.cry
+[00:54:58] [Worker-ResourceReload-9/WARN]: File cobblemon:sounds/pokemon/latios_cry.ogg does not exist, cannot add it to event cobblemon:pokemon.latios.cry
+[00:54:58] [Render thread/INFO]: Loaded 19 custom tera map
+[00:54:58] [Worker-ResourceReload-12/WARN]: Invalid path in datapack: cobblemon:models/item/handheld_rod_template_modern - Copy.json, ignoring
+[00:54:58] [Worker-ResourceReload-0/INFO]: Found unifont_jp_patch-15.1.05.hex, loading
+[00:54:58] [Worker-ResourceReload-6/WARN]: Found animation file with improper file name format; animation files should end in .animation.json: 'pokeblocks:animations/animation.spin.json'
+[00:54:58] [Worker-ResourceReload-4/WARN]: Unsupported geometry json version for model pokeblocks:geo/pokedoll_skibidi_mewlet.geo.json. Supported versions: 1.12.0
+[00:54:58] [Worker-ResourceReload-6/WARN]: Found animation file with improper file name format; animation files should end in .animation.json: 'pokeblocks:animations/block/animation.spin.json'
+[00:54:58] [Render thread/INFO]: [FANCYMENU] Initializing screen customization engine! Addons should NOT REGISTER TO REGISTRIES anymore now!
+[00:54:58] [Worker-ResourceReload-3/WARN]: Found animation file with improper file name format; animation files should end in .animation.json: 'pokeblocks:animations/entity/animation.spin.json'
+[00:54:58] [Worker-ResourceReload-8/WARN]: Found animation file with improper file name format; animation files should end in .animation.json: 'pokeblocks:animations/item/animation.spin.json'
+[00:54:58] [Render thread/INFO]: [FANCYMENU] Starting late client initialization phase..
+[00:54:58] [Render thread/INFO]: [KONKRETE] Client-side modules initialized and ready to use!
+[00:54:58] [Render thread/INFO]: Cached all modded block culling states
+[00:54:58] [Render thread/INFO]: Music Notification initialized
+[00:54:58] [Render thread/INFO]: Loaded 124 default key bindings.
+[00:54:58] [Render thread/INFO]: Applied 124 defaults to key mappings (0 keys were reconfigured).
+[00:54:58] [Render thread/INFO]: Loaded default options for keymappings
+[00:54:58] [Render thread/INFO]: Loading Xaero's World Map - Stage 2/2
+[00:54:58] [Render thread/INFO]: New world map region cache hash code: 403126532
+[00:54:59] [Worker-ResourceReload-11/WARN]: Texture cobblemon:item/fishing/bobber_hook with size 8x8 limits mip level from 4 to 3
+[00:54:59] [Worker-ResourceReload-11/WARN]: minecraft:textures/atlas/blocks.png: dropping miplevel from 4 to 3, because of minimum power of two: 8
+[00:54:59] [Worker-ResourceReload-8/WARN]: Exception loading blockstate definition: 'cobblemon-additions:blockstates/pokemon_spawner.json' missing model for variant: 'cobblemon-additions:pokemon_spawner#'
+[00:54:59] [Worker-ResourceReload-8/WARN]: Exception loading blockstate definition: 'cobblemon-additions:blockstates/pokemon_trial_spawner.json' missing model for variant: 'cobblemon-additions:pokemon_trial_spawner#powered=true'
+[00:54:59] [Worker-ResourceReload-8/WARN]: Exception loading blockstate definition: 'cobblemon-additions:blockstates/pokemon_trial_spawner.json' missing model for variant: 'cobblemon-additions:pokemon_trial_spawner#powered=false'
+[00:54:59] [Render thread/ERROR]: io exception while checking versions: Connect timed out
+[00:54:59] [Render thread/INFO]: Registered player tracker system: map_synced
+[00:54:59] [Render thread/INFO]: Xaero's WorldMap Mod: Xaero's minimap found!
+[00:54:59] [Render thread/INFO]: Registered player tracker system: minimap_synced
+[00:54:59] [Render thread/INFO]: No Optifine!
+[00:54:59] [Render thread/INFO]: Xaero's World Map: No Vivecraft!
+[00:54:59] [Render thread/INFO]: Xaero's World Map: Iris found!
+[00:54:59] [Render thread/INFO]: Profile: Custom (+66 options changed by user)
+[00:55:00] [Render thread/INFO]: Using shaderpack: COBBLEVERSE - Shaders
+[00:55:00] [Render thread/INFO]: Loading Xaero's Minimap - Stage 2/2
+[00:55:01] [Render thread/WARN]: io exception while checking versions: Connect timed out
+[00:55:01] [Worker-ResourceReload-8/WARN]: Unable to load model: 'minecraft:block/ominous_trial_spawner' referenced from: legendarymonuments:block/pokemon_trial_spawner_ominous: java.io.FileNotFoundException: minecraft:models/block/ominous_trial_spawner.json
+[00:55:01] [Render thread/INFO]: Registered player tracker system: minimap_synced
+[00:55:01] [Render thread/INFO]: Xaero's Minimap: World Map found!
+[00:55:01] [Render thread/INFO]: No Optifine!
+[00:55:01] [Render thread/INFO]: Xaero's Minimap: No Vivecraft!
+[00:55:01] [Render thread/INFO]: Xaero's Minimap: Iris found!
+[00:55:01] [Render thread/INFO]: Loading XaeroLib common 2/2!
+[00:55:01] [Render thread/INFO]: Loading XaeroLib client 2/2!
+[00:55:01] [Worker-ResourceReload-8/WARN]: Unable to load model: 'cobblemon-additions:item/pokemon_trial_spawner' referenced from: cobblemon-additions:item/pokemon_trial_spawner: java.io.FileNotFoundException: cobblemon-additions:models/item/pokemon_trial_spawner.json
+[00:55:01] [Worker-ResourceReload-8/WARN]: Unable to load model: 'cozyhome:block/falling_liquid' referenced from: cozyhome:item/falling_liquid: java.io.FileNotFoundException: cozyhome:models/block/falling_liquid.json
+[00:55:01] [Worker-ResourceReload-8/WARN]: Unable to load model: 'cobblemon-additions:item/pokemon_spawner' referenced from: cobblemon-additions:item/pokemon_spawner: java.io.FileNotFoundException: cobblemon-additions:models/item/pokemon_spawner.json
+[00:55:07] [Worker-ResourceReload-8/WARN]: Missing textures in model cobblemon:relic_coin_pouch#inventory:
+    minecraft:textures/atlas/blocks.png:cobblemon:block/decorative_items/relic_coin_pouch
+[00:55:07] [Worker-ResourceReload-8/WARN]: Missing textures in model pokeblocks:gigantic_pokedoll_shiny_cubchoo_animated#inventory:
+    minecraft:textures/atlas/blocks.png:pokeblocks:block/pokedoll_shiny_cubchoo_animated_texture
+[00:55:07] [Worker-ResourceReload-8/WARN]: Missing textures in model pokeblocks:gigantic_pokedoll_shiny_cubchoo_animated#facing=east:
+    minecraft:textures/atlas/blocks.png:pokeblocks:block/pokedoll_shiny_cubchoo_animated_texture
+[00:55:07] [Worker-ResourceReload-8/WARN]: Missing textures in model cozyhome:mud_sink#contains=water,facing=south,level=3,triggered=false,waterlogged=false:
+    minecraft:textures/atlas/blocks.png:cozyhome:block/inset_water_still
+[00:55:07] [Worker-ResourceReload-8/WARN]: Missing textures in model carved_wood:trapped_pale_oak_chest#facing=west,type=left,waterlogged=true:
+    minecraft:textures/atlas/blocks.png:vanillabackport:block/pale_oak_planks
+[00:55:07] [Render thread/WARN]: Missing sound for event: minecraft:item.goat_horn.play
+[00:55:07] [Render thread/WARN]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[00:55:07] [Render thread/WARN]: Missing sound for event: cobblemon:ride.loop.leather
+[00:55:07] [Render thread/WARN]: Missing sound for event: cobblemon:ride.loop.plumage
+[00:55:09] [Render thread/INFO]: OpenAL initialized on device MacBook Pro Speakers
+[00:55:09] [Render thread/INFO]: Initializing Sound Physics
+[00:55:09] [Render thread/INFO]: EFX Extension recognized
+[00:55:09] [Render thread/INFO]: Max auxiliary sends: 4
+[00:55:09] [Render thread/INFO]: Aux slot 1 created
+[00:55:09] [Render thread/INFO]: Aux slot 2 created
+[00:55:09] [Render thread/INFO]: Aux slot 3 created
+[00:55:09] [Render thread/INFO]: Aux slot 4 created
+[00:55:09] [Render thread/INFO]: EFX ready
+[00:55:09] [Render thread/INFO]: Sound engine started
+[00:55:09] [Render thread/INFO]: [FANCYMENU] Reloading AudioResourceHandler after Minecraft SoundEngine reload..
+[00:55:09] [Render thread/INFO]: Created: 8192x4096x3 minecraft:textures/atlas/blocks.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 2048x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 1024x1024x4 minecraft:textures/atlas/chest.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 128x128x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[00:55:09] [Render thread/INFO]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[00:55:09] [Render thread/INFO]: [ETF]: emissive suffixes loaded: {_e}
+[00:55:10] [Render thread/INFO]: Created: 4096x2048x0 minecraft:textures/atlas/particles.png-atlas
+[00:55:10] [Render thread/INFO]: Created: 512x512x0 minecraft:textures/atlas/paintings.png-atlas
+[00:55:10] [Render thread/INFO]: Created: 256x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[00:55:10] [Render thread/INFO]: Created: 256x128x0 minecraft:textures/atlas/map_decorations.png-atlas
+[00:55:10] [Render thread/INFO]: Created: 4096x2048x0 minecraft:textures/atlas/gui.png-atlas
+[00:55:10] [Render thread/WARN]: Shader cobblemon:particle_add could not find sampler named Sampler2 in the specified shader program.
+[00:55:10] [Render thread/WARN]: Shader cobblemon:particle_cutout could not find sampler named Sampler2 in the specified shader program.
+[00:55:10] [Render thread/WARN]: Shader rendertype_entity_cutout could not find uniform named IViewRotMat in the specified shader program.
+[00:55:10] [Render thread/WARN]: Shader rendertype_entity_translucent could not find uniform named IViewRotMat in the specified shader program.
+[00:55:10] [Render thread/WARN]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[00:55:11] [Render thread/INFO]: [FANCYMENU] Reloading resources..
+[00:55:11] [Render thread/INFO]: [FANCYMENU] Pre-loading resources..
+[00:55:11] [Render thread/INFO]: Loaded 2 custom leaf colors: [minecraft:azalea_leaves, minecraft:flowering_azalea_leaves]
+[00:55:11] [Render thread/INFO]: Created: 128x128x0 cobblemon:textures/atlas/berries.png-atlas
+[00:55:11] [Render thread/INFO]: Loading assets...
+[00:55:11] [Render thread/INFO]: Loading particle effects...
+[00:55:12] [Render thread/INFO]: Loaded 1314 particle effects
+[00:55:12] [Render thread/INFO]: Loading animations...
+[00:55:14] [Render thread/INFO]: Loaded 11207 animations from 1305 animation groups
+[00:55:14] [Render thread/INFO]: Loading varying Bedrock assets...
+[00:55:14] [Render thread/INFO]: Loaded 1561 models.
+[00:55:14] [Render thread/INFO]: Loaded 1380 posers.
+[00:55:14] [Render thread/INFO]: Loaded 3842 variations.
+[00:55:14] [Render thread/INFO]: Loaded 72 berry models
+[00:55:14] [Render thread/INFO]: Loaded 5 misc models
+[00:55:14] [Render thread/INFO]: Loaded assets
+[00:55:14] [Render thread/INFO]: Loaded 3 biome platform render data
+[00:55:14] [Render thread/INFO]: Loaded 1 dimension plates
+[00:55:14] [Render thread/INFO]: Loaded 1 clouds
+[00:55:14] [Render thread/INFO]: Data pack initialized: rctmod
+[00:55:14] [Render thread/INFO]: Data pack initialized: file/Cobblemon Interface Modded v1.9.4.zip
+[00:55:15] [Render thread/INFO]: Data pack initialized: file/COBBLEVERSE RCTmod RP.zip
+[00:55:15] [Render thread/INFO]: Successfully reloaded the XaeroLib shaders!
+[00:55:15] [Render thread/INFO]: [FANCYMENU] Minecraft resource reload: FINISHED
+[00:55:15] [Render thread/INFO]: [ETF]: reloading ETF data.
+[00:55:15] [Render thread/INFO]: [ETF]: emissive suffixes loaded: {_e}
+[00:55:15] [Render thread/INFO]: 1 chiseling plugins were registered: [rechiseled:datapacks]
+[00:55:15] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: title_screen
+[00:55:15] [Render thread/INFO]: Creating pipeline for dimension minecraft:overworld
+[00:55:15] [Render thread/WARN]: Program link log for centerDepthSmooth: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'Position' to match BindAttributeLocation request.
+
+[00:55:16] [Render thread/WARN]: Program link log for deferred1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'eastVec' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite2: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite3: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite4: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite5: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite6: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for composite7: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:16] [Render thread/WARN]: Program link log for final: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_trans: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:55:19] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_translucent: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'blockUV' not read by fragment shader
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:55:19] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: com.lumyverse.lumymon.screen.client.WelcomeScreen
+[00:55:19] [Render thread/WARN]: @Redirect conflict. Skipping musicnotification.common.mixins.json:MixinToastManagerEntry from mod musicnotification->@Redirect::playSound(Lnet/minecraft/class_368$class_369;Lnet/minecraft/class_1144;)V with priority 1000, already redirected by mixins.brb-common.json:toasts.SuppressUnlockSound from mod brb->@Redirect::playSound(Lnet/minecraft/class_368$class_369;Lnet/minecraft/class_1144;)V with priority 1000
+[00:55:19] [Render thread/WARN]: @Redirect conflict. Skipping musicnotification.common.mixins.json:MixinToastManagerEntry from mod musicnotification->@Redirect::playSound(Lnet/minecraft/class_368$class_369;Lnet/minecraft/class_1144;)V with priority 1000, already redirected by mixins.brb-common.json:toasts.SuppressUnlockSound from mod brb->@Redirect::playSound(Lnet/minecraft/class_368$class_369;Lnet/minecraft/class_1144;)V with priority 1000
+[00:55:21] [Render thread/WARN]: Game took 42.277 seconds to start
+[00:55:25] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: options_screen
+[00:55:26] [Render thread/WARN]: Id must be specified in OptionPage: 'General'
+[00:55:26] [Render thread/WARN]: Id must be specified in OptionPage: 'Quality'
+[00:55:26] [Render thread/WARN]: Id must be specified in OptionPage: 'Performance'
+[00:55:26] [Render thread/WARN]: Id must be specified in OptionPage: 'Advanced'
+[00:55:26] [Render thread/WARN]: Id must be specified in OptionPage: 'Shader Packs...'
+[00:55:26] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: net.caffeinemc.mods.sodium.client.gui.SodiumOptionsGUI
+[00:55:26] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: me.flashyreese.mods.reeses_sodium_options.client.gui.SodiumVideoOptionsScreen
+[00:55:31] [Render thread/WARN]: Id must be specified in OptionPage: 'General'
+[00:55:31] [Render thread/WARN]: Id must be specified in OptionPage: 'Quality'
+[00:55:31] [Render thread/WARN]: Id must be specified in OptionPage: 'Performance'
+[00:55:31] [Render thread/WARN]: Id must be specified in OptionPage: 'Advanced'
+[00:55:31] [Render thread/WARN]: Id must be specified in OptionPage: 'Shader Packs...'
+[00:55:36] [Render thread/INFO]: Flushed changes to Minecraft configuration
+[00:55:41] [Render thread/INFO]: Flushed changes to Minecraft configuration
+[00:55:48] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: select_world_screen
+[00:55:50] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: generic_dirt_message_screen
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/bedroom; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/attic; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/blacksmith; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/miner; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/gardening; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/ice_chest; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/kitchen; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/sittingroom; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/workshop; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/pokecenter; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/potions; skipping roll scaling
+[00:55:51] [Worker-ResourceReload-11/WARN]: Could not extract numeric min/max for bca:general/easter_egg; skipping roll scaling
+[00:55:52] [Worker-ResourceReload-11/INFO]: Registering 3 commands
+[00:55:52] [Worker-ResourceReload-11/INFO]: Commands registered
+[00:55:52] [Worker-ResourceReload-11/INFO]: Loading config file lenientdeath.json5
+[00:55:52] [Worker-ResourceReload-11/INFO]: [FOF] Preparing to read move data
+[00:55:52] [Worker-ResourceReload-1/INFO]: All Tags to be dealt with: [accessories:belt, accessories:back]
+[00:55:52] [Worker-ResourceReload-1/WARN]: [RuntimeTagModification] Adding Entries from [trinkets:legs/belt] to [accessories:belt]: 
+     [toms_storage:adv_wireless_terminal (from toms_storage)]
+[00:55:52] [Worker-ResourceReload-1/WARN]: [RuntimeTagModification] Adding Entries from [trinkets:chest/back] to [accessories:back]: 
+     [sophisticatedbackpacks:backpack (from sophisticatedbackpacks), sophisticatedbackpacks:copper_backpack (from sophisticatedbackpacks), sophisticatedbackpacks:iron_backpack (from sophisticatedbackpacks), sophisticatedbackpacks:gold_backpack (from sophisticatedbackpacks), sophisticatedbackpacks:diamond_backpack (from sophisticatedbackpacks), sophisticatedbackpacks:netherite_backpack (from sophisticatedbackpacks)]
+[00:55:52] [Worker-ResourceReload-2/INFO]: Loaded 0 Custom Model Data mappings from Data Packs.
+[00:55:53] [Render thread/INFO]: Loaded 5835 recipes
+[00:55:53] [Render thread/INFO]: Loaded 4673 advancements
+[00:55:53] [Render thread/INFO]: Loaded 0 custom elemental types
+[00:55:53] [Render thread/INFO]: Loaded 0 custom elemental statuses
+[00:55:53] [Render thread/INFO]: Loaded 10 server scripts and 1 client scripts
+[00:55:54] [Render thread/INFO]: Loaded 937 moves
+[00:55:54] [Render thread/INFO]: Loaded 314 abilities
+[00:55:54] [Render thread/INFO]: FOF tasks injected
+[00:55:54] [Render thread/INFO]: Loaded 49 entity behaviours
+[00:55:54] [Render thread/INFO]: Finished additions
+[00:55:54] [cobblemon Datafixer Bootstrap/INFO]: 4 Datafixer optimizations took 2 milliseconds
+[00:55:55] [Render thread/INFO]: Loaded 1025 Pokémon species
+[00:55:55] [Render thread/INFO]: Loaded 28 spawn detail presets.
+[00:55:55] [Render thread/INFO]: Starting dummy Showdown battle to force it to pre-load data.
+[00:55:55] [Render thread/INFO]: Imported 266 held item IDs from showdown
+[00:55:55] [Render thread/INFO]: Loaded 19 fossils
+[00:55:55] [Render thread/ERROR]: Unable to apply dex addition cobblemon:mega_z as the sub-dex cobblemon:mega_z does not exist
+[00:55:55] [Render thread/INFO]: Loaded 6 callbacks and 0 client callbacks
+[00:55:55] [Render thread/INFO]: Loaded 168 marks
+[00:55:55] [Render thread/INFO]: Loaded 70 berries
+[00:55:56] [Render thread/INFO]: Loaded 137 Pokémon interaction sets
+[00:55:56] [Render thread/INFO]: Loaded 17 biome platforms
+[00:55:57] [Render thread/INFO]: Registered 19225 raid bosses
+[00:55:57] [Render thread/INFO]: Reloading configuration
+[00:55:57] [Render thread/INFO]: Done reloading configuration
+[00:55:57] [Render thread/INFO]: [FOF] 72 move data files processed.
+[00:55:57] [Render thread/INFO]: Poké Snack Blacklist: Loaded 47 species from custom.json
+[00:55:57] [Render thread/INFO]: Poké Snack Blacklist: Loaded 20 species from paradox.json
+[00:55:57] [Render thread/INFO]: Custom Model Data Mappings are now ready.
+[00:55:57] [ForkJoinPool.commonPool-worker-2/INFO]: Loaded 48 translation keys
+[00:55:57] [Render thread/INFO]: Loaded 1 trades
+[00:55:57] [Render thread/INFO]: Loaded 44 chiseling recipes
+[00:55:57] [Render thread/WARN]: Not all defined tags for registry ResourceKey[minecraft:root / minecraft:worldgen/biome] are present in data pack: cobbleverse:has_structure/lake_acuity, cobbleverse:has_structure/lake_valor, cobbleverse:has_structure/lake_verity, cobbleverse:has_structure/stark_mountain, cobbleverse:has_structure/turnback_cave
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 9: Biome 'terralith:alpha_islands' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 10: Biome 'terralith:alpha_islands_winter' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 11: Biome 'terralith:basalt_cliffs' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 12: Biome 'terralith:cave/infested_caves' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 13: Biome 'terralith:cave/mantle_caves' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 14: Biome 'terralith:cave/thermal_caves' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 15: Biome 'terralith:cave/tuff_caves' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 16: Biome 'terralith:desert_spires' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 17: Biome 'terralith:emerald_peaks' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 18: Biome 'terralith:fractured_savanna' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 19: Biome 'terralith:frozen_cliffs' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 20: Biome 'terralith:granite_cliffs' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 21: Biome 'terralith:gravel_desert' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 22: Biome 'terralith:haze_mountain' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 23: Biome 'terralith:highlands' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 24: Biome 'terralith:jungle_mountains' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 25: Biome 'terralith:painted_mountains' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 26: Biome 'terralith:rocky_shrubland' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 27: Biome 'terralith:savanna_badlands' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 28: Biome 'terralith:scarlet_mountains' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 29: Biome 'terralith:shield_clearing' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 30: Biome 'terralith:skylands_autumn' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 31: Biome 'terralith:skylands_spring' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 32: Biome 'terralith:skylands_summer' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 33: Biome 'terralith:skylands_winter' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 34: Biome 'terralith:snowy_maple_forest' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 35: Biome 'terralith:stony_spires' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 36: Biome 'terralith:tropical_jungle' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 37: Biome 'terralith:warped_mesa' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 38: Biome 'terralith:white_mesa' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 39: Biome 'terralith:windswept_spires' does not exist, ignoring rule
+[00:55:57] [Render thread/WARN]: [BiomeReplacer] Config issue on line 40: Biome 'terralith:yellowstone' does not exist, ignoring rule
+[00:55:57] [Render thread/INFO]: [BiomeReplacer] Loaded 0 rules (0 direct, 0 tag-based) and ignored 32
+[00:55:57] [Render thread/INFO]: [BiomeReplacer] No rules found, not replacing anything
+[00:55:57] [Render thread/WARN]: Initial datapack load took 6.943 s
+[00:55:57] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: progress_screen
+[00:55:57] [Render thread/INFO]: [ETF]: emissive suffixes loaded: {_e}
+[00:55:57] [Render thread/INFO]: Applied 1127 biome modifications to 69 of 69 new biomes in 17.60 ms
+[00:55:57] [Server thread/INFO]: Loading default shop config...
+[00:55:57] [Server thread/INFO]: Default shop config loaded!
+[00:55:57] [Server thread/INFO]: Loading bank config...
+[00:55:57] [Server thread/INFO]: Bank config loaded!
+[00:55:57] [Server thread/WARN]: Error loading class: com/github/d0ctorleon/mythsandlegends/cobblemon/spawning/condition/item/KeyItemCondition (java.lang.ClassNotFoundException: com/github/d0ctorleon/mythsandlegends/cobblemon/spawning/condition/item/KeyItemCondition)
+[00:55:57] [Server thread/INFO]: Registered 8 collectors and 4 block collectors
+[00:55:57] [Server thread/INFO]: MobsBeGone >> Total Entity Types: 159 | Bit Array Size: 3 longs / 192 bits | Blacklisted Entities: 80
+[00:55:57] [Server thread/INFO]: MobsBeGone >> Up and running!
+[00:55:57] [Server thread/INFO]: Starting integrated minecraft server version 1.21.1
+[00:55:57] [Server thread/INFO]: Generating keypair
+[00:55:57] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: level_loading_screen
+[00:55:58] [Server thread/INFO]: Preparing start region for dimension minecraft:overworld
+[00:55:58] [Server thread/WARN]: Method overwrite conflict for removeIf in modernfix-common.mixins.json:bugfix.paper_chunk_patches.SortedArraySetMixin from mod modernfix, previously written by net.caffeinemc.mods.lithium.mixin.collections.chunk_tickets.SortedArraySetMixin. Skipping method.
+[00:55:58] [Render thread/INFO]: Preparing spawn area: 0%
+[00:55:58] [Render thread/INFO]: Preparing spawn area: 0%
+[00:55:58] [Render thread/INFO]: Time elapsed: 915 ms
+[00:55:59] [Server thread/INFO]: Optimizing spawn pools...
+[00:55:59] [Server thread/INFO]: [BattleExtras] Loaded server config from /Users/manuelantunes/Library/Application Support/minecraft/versions/Minecraft-Dos-Crias/config/cobblemon-battle-extras-server.json
+[00:55:59] [Server thread/INFO]: Initializing progress storage systems
+[00:55:59] [Server thread/INFO]: === STARTING SHRINE TRACKER INITIALIZATION ===
+[00:55:59] [Server thread/INFO]: Successfully loaded shrine progress data for 1 worlds and 1 total players
+[00:55:59] [Server thread/INFO]: === SHRINE TRACKER INITIALIZATION SUCCESSFUL ===
+[00:55:59] [Server thread/INFO]: Data pack initialized: rctmod
+[00:55:59] [Server thread/INFO]: Data pack initialized: COBBLEVERSE-RCT-DP-v18.zip
+[00:56:01] [Server thread/INFO]: Registered 1714 trainers
+[00:56:01] [Server thread/INFO]: Changing view distance to 12, from 10
+[00:56:01] [Server thread/INFO]: Changing simulation distance to 12, from 0
+[00:56:01] [Server thread/WARN]: Can't keep up! Is the server overloaded? Running 2821ms or 56 ticks behind
+[00:56:01] [Server thread/INFO]: [STDOUT]: Lithium Cached BlockState Flags are disabled!
+[00:56:02] [Netty Local Client IO #0/INFO]: Received server config
+[00:56:02] [Server thread/INFO]: ManuelAntunes[local:E:2ccd511b] logged in with entity id 26 at (-6.359529932978691, 97.0, 1.0393733971409813)
+[00:56:02] [Server thread/INFO]: Sending server config values to client
+[00:56:02] [Server thread/INFO]: Player ManuelAntunes joined, loading progress data
+[00:56:02] [Render thread/INFO]: Minimap required item set to nothing.
+[00:56:02] [Render thread/INFO]: New Xaero hud session initialized!
+[00:56:02] [Render thread/INFO]: Fullscreen map required item set to nothing.
+[00:56:02] [Server thread/INFO]: ManuelAntunes joined the game
+[00:56:02] [Render thread/INFO]: New world map session initialized!
+[00:56:02] [Render thread/INFO]: Loaded 63 potions.
+[00:56:02] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: receiving_level_screen
+[00:56:02] [Render thread/INFO]: Reloading pipeline on dimension change: minecraft:overworld => minecraft:overworld
+[00:56:02] [Render thread/INFO]: Destroying pipeline minecraft:overworld
+[00:56:02] [Server thread/INFO]: Registered trainer player: ManuelAntunes
+[00:56:02] [Render thread/INFO]: Creating pipeline for dimension minecraft:overworld
+[00:56:02] [Render thread/WARN]: Program link log for centerDepthSmooth: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'Position' to match BindAttributeLocation request.
+
+[00:56:02] [Render thread/WARN]: Program link log for deferred1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'eastVec' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite2: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite3: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite4: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite5: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite6: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for composite7: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:02] [Render thread/WARN]: Program link log for final: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] REIPlugin starting main-reload for START.
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] Plugins (20):
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] ========================================
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin starting main-reload for START.
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] Plugins (14):
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:03] [REI-ReloadPlugins/INFO]: [REI] ========================================
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] ****************************************
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin starting main-reload for START.
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] Plugins (6):
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] ****************************************
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] REIPlugin finished post-reload for START in 497.3 μs, totaling 34.17 ms.
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin finished post-reload for START in 381.1 μs, totaling 564.3 ms.
+[00:56:04] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin finished post-reload for START in 109.4 μs, totaling 1.109 ms.
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_trans: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:05] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_translucent: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'blockUV' not read by fragment shader
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:05] [Render thread/INFO]: Started 8 worker threads
+[00:56:05] [Render thread/WARN]: It seems the given player has no slots bound to it within a init call, is that desired?
+[00:56:05] [Render thread/INFO]: Registered 1 client collectors
+[00:56:05] [Server thread/INFO]: Channel update: ManuelAntunes -> default
+[00:56:05] [Render thread/INFO]: [CatchRateDisplay] Registered /catchrate command
+[00:56:05] [Render thread/INFO]: Applying server overrides
+[00:56:05] [Render thread/INFO]: Responding with client values
+[00:56:05] [Server thread/INFO]: Receiving client config
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] REIPlugin starting main-reload for START.
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] Plugins (20):
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin starting main-reload for START.
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] Plugins (14):
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:05] [REI-ReloadPlugins/INFO]: [REI] %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+[00:56:05] [Render thread/WARN]: [REI] Found 1 existing reload task(s) after trying to terminate them!
+[00:56:05] [Render thread/INFO]: Minimap updated server level id: 971116205 for world ResourceKey[minecraft:dimension / minecraft:overworld]
+[00:56:05] [Render thread/INFO]: Loaded 4231 advancements
+[00:56:05] [Server thread/INFO]: [FANCYMENU] A client with FancyMenu installed joined the server: ManuelAntunes
+[00:56:05] [Render thread/INFO]: Destroying pipeline minecraft:overworld
+[00:56:06] [Render thread/INFO]: Profile: Custom (+66 options changed by user)
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin starting main-reload for START.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] Plugins (6):
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIPlugin finished post-reload for START in 248.5 μs, totaling 6.017 ms.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin finished post-reload for START in 279.0 μs, totaling 547.6 ms.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin finished post-reload for START in 96.38 μs, totaling 870.9 μs.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIPlugin starting main-reload for END.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] Plugins (20):
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] @@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] ========================================
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin starting main-reload for END.
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] Plugins (14):
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultClientPlugin of DefaultClientPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) RoughlyEnoughItemsIntegration of RoughlyEnoughItemsIntegration [waystones]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) TrinketsREIPlugin of TrinketsREIPlugin [trinkets]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIPlugin of REIPlugin [toms_storage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedstorage]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedcore]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIClientCompat of REIClientCompat [sophisticatedbackpacks]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) HideIngredientsFromTagsPlugin of HideIngredientsFromTagsPlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultClientRuntimePlugin of DefaultClientRuntimePlugin [roughlyenoughitems]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) ChiselingREIPlugin of ChiselingREIPlugin [rechiseled]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) OwoReiPlugin of OwoReiPlugin [owo]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) LumyREI of LumyREI [lumyrei]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) CobbleFurniesREIClient of CobbleFurniesREIClient [cobblefurnies]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) AccessoriesClientREIPlugin of AccessoriesClientREIPlugin [accessories]
+[00:56:06] [REI-ReloadPlugins/INFO]: [REI] ========================================
+[00:56:06] [Render thread/INFO]: Using shaderpack: COBBLEVERSE - Shaders
+[00:56:06] [Render thread/INFO]: Creating pipeline for dimension minecraft:overworld
+[00:56:06] [Render thread/WARN]: Program link log for centerDepthSmooth: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'Position' to match BindAttributeLocation request.
+
+[00:56:06] [Render thread/WARN]: Program link log for deferred1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'eastVec' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite1: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite2: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite3: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'UV0' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite4: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+WARNING: Output of vertex shader 'texCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite5: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite6: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for composite7: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:06] [Render thread/WARN]: Program link log for final: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_midTexCoord' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'iris_Entity' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'mc_Entity' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin starting main-reload for END.
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] Plugins (6):
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (-100.00) DefaultPlugin of DefaultPlugin [roughlyenoughitems]
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) FabricFluidAPISupportPlugin
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedstorage]
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedcore]
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) REIServerCompat of REIServerCompat [sophisticatedbackpacks]
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI]  - (0.00) DefaultRuntimePlugin of DefaultRuntimePlugin [roughlyenoughitems]
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] OOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOOO
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] REIPlugin finished post-reload for END in 253.0 μs, totaling 12.32 ms.
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] REIClientPlugin finished post-reload for END in 614.1 μs, totaling 1.091 s.
+[00:56:07] [REI-ReloadPlugins/INFO]: [REI] REIServerPlugin finished post-reload for END in 97.00 μs, totaling 2.686 ms.
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_shadow_trans: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Could not find vertex shader attribute 'at_midBlock' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-terrain_cutout: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_terrain_cutout: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Shader compilation log for iris:sodium-shader-translucent: WARNING: 0:3: extension 'GL_ARB_derivative_control' is not supported
+
+[00:56:09] [Render thread/WARN]: Program link log for sodium:chunk_shader_for_translucent: WARNING: Could not find vertex shader attribute 'at_tangent' to match BindAttributeLocation request.
+WARNING: Output of vertex shader 'blockUV' not read by fragment shader
+WARNING: Output of vertex shader 'atMidBlock' not read by fragment shader
+WARNING: Output of vertex shader 'iris_FogFragCoord' not read by fragment shader
+
+[00:56:09] [Render thread/INFO]: [FANCYMENU] Connected to a server with FancyMenu installed: local_lan_world
+[00:56:09] [Render thread/WARN]: Error while parsing the block ID map entry for "block.10604":
+[00:56:09] [Render thread/WARN]: - The block toms_storage:level_emitter has no property with the name lit, ignoring!
+[00:56:09] [Render thread/WARN]: Error while parsing the block ID map entry for "block.10605":
+[00:56:09] [Render thread/WARN]: - The block toms_storage:level_emitter has no property with the name lit, ignoring!
+[00:56:09] [Render thread/WARN]: Error while parsing the block ID map entry for "block.10944":
+[00:56:09] [Render thread/WARN]: - The block minecraft:creaking_heart has no property with the name active, ignoring!
+[00:56:09] [Render thread/WARN]: Error while parsing the block ID map entry for "block.10948":
+[00:56:09] [Render thread/WARN]: - The block minecraft:creaking_heart has no property with the name active, ignoring!
+[00:56:09] [Render thread/INFO]: Stopping worker threads
+[00:56:09] [Render thread/INFO]: Started 8 worker threads
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named ModelViewMat in the specified shader program.
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named ProjMat in the specified shader program.
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named ColorModulator in the specified shader program.
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named FogStart in the specified shader program.
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named FogEnd in the specified shader program.
+[00:56:09] [Render thread/WARN]: Shader clouds could not find uniform named FogColor in the specified shader program.
+[00:56:09] [Render thread/INFO]: Reloading radar icon resources...
+[00:56:09] [Render thread/INFO]: Reloaded radar icon resources!
+[00:56:10] [Render thread/WARN]: Time from main menu to in-game was 12.676468 seconds
+[00:56:10] [Render thread/WARN]: Total time to load game and open world was 54.95347 seconds
+[00:56:18] [Render thread/INFO]: [FANCYMENU] ScreenCustomizationLayer registered: pause_screen
+[00:56:18] [Server thread/INFO]: Saving and pausing game...
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:overworld
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_end
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/lumymon:origin
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/cobblemonraiddens:raid_dimension
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_nether
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/legendarymonuments:distortion_world
+[00:56:18] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/lumymon:nightmare
+[00:56:19] [Render thread/INFO]: Xaero hud session finalized.
+[00:56:19] [Render thread/INFO]: Finalizing world map session...
+[00:56:19] [Thread-13/INFO]: World map force-cleaned!
+[00:56:19] [Netty Server IO #1/INFO]: Player ManuelAntunes disconnected, saving their progress data
+[00:56:19] [Netty Server IO #1/INFO]: Saved shrine progress for player ManuelAntunes in world Test_2000123564
+[00:56:19] [Render thread/INFO]: World map session finalized.
+[00:56:19] [Server thread/INFO]: ManuelAntunes lost connection: Disconnected
+[00:56:19] [Server thread/INFO]: ManuelAntunes left the game
+[00:56:19] [Server thread/INFO]: Unregistered trainer player: ManuelAntunes
+[00:56:19] [Server thread/INFO]: Stopping singleplayer server as player logged out
+[00:56:19] [Server thread/INFO]: Server stopping, saving all player progress data
+[00:56:19] [Server thread/INFO]: Stopping server
+[00:56:19] [Server thread/INFO]: Saving players
+[00:56:19] [Server thread/INFO]: Saving worlds
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:overworld
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_end
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/lumymon:origin
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/cobblemonraiddens:raid_dimension
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/minecraft:the_nether
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/legendarymonuments:distortion_world
+[00:56:20] [Server thread/INFO]: Saving chunks for level 'ServerLevel[Test]'/lumymon:nightmare
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (Test): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (origin): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (raid_dimension): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (distortion_world): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage (nightmare): All chunks are saved
+[00:56:20] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Server thread/INFO]: Clearing potions...
+[00:56:20] [Render thread/INFO]: Stopping worker threads
+[00:56:20] [Render thread/INFO]: Destroying pipeline minecraft:overworld
+[00:56:20] [Render thread/INFO]: Profile: Custom (+66 options changed by user)
+[00:56:21] [Render thread/INFO]: Using shaderpack: COBBLEVERSE - Shaders
+[00:56:27] [CullThread/INFO]: [STDOUT]: Shutting down culling task!
+[00:56:27] [Render thread/INFO]: Stopping!
+[00:56:27] [Render thread/INFO]: [ETF]: emissive suffixes loaded: {_e}
+[00:56:28] [Render thread/INFO]: Discarded config watch service
